@@ -1,3 +1,1 @@
-# for-beginner-
-new 
-# for-beginner-
+# zaw-stet-name
